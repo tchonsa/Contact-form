@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+
+  <title>Contact form</title>
+
+  <style>.attribution { text-align: center;}
+    .attribution a { color: hsl(228, 45%, 44%); }</style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h2>Contact Us</h2>
+
+    <form name="myForm" id="contactForm" novalidate>
+
+      <div class="full-name">
+
+        <div class="fname">
+          <label for="fname">First Name *</label><br>
+          <input id="fname" type="text" required name="fname">
+          <p class="erreur">This field is required</p>
+
+        </div>
+        <div class="lname">
+          <label for="lname">Last Name *</label><br>
+          <input id="lname" type="text" required>
+          <p class="erreur">This field is required</p>
+
+        </div>
+
+
+      </div>
+
+      <div class="email">
+        <label for="email">Email Address *</label><br>
+        <input type="email" name="" id="email" required>
+        <p class="erreur">Please enter a valid email address</p>
+
+      </div>
+
+
+      <div class="query-type">
+
+        <div class="options">
+
+          <div class="option1">
+            <label for="option1">Query Type *</label><br>
+            <div class="option-box">
+              <input type="radio" value="option1" id="option1" name="query">
+              <span>General Enquiry</span>
+            </div>
+
+          </div>
+
+          <div class="option2">
+            <label for="option2"></label><br>
+            <div class="option-box">
+              <input type="radio" value="option2" id="option2" name="query">
+              <span>Support Request</span>
+            </div>
+          </div>
+        </div>
+        <p class="erreur">Please select a query type</p>
+      </div>
+
+      <div class="message">
+        <label for="message">Message *</label><br>
+        <textarea id="message" cols="70" rows="7" required></textarea>
+        <p class="erreur">This field is required</p>
+      </div>
+
+      <div class="consent">
+        <label for="consent"></label>
+        <div class="checkbox">
+          <input type="checkbox" id="consent" required>
+          <span>I consent to being contacted by the team *</span>
+        </div>
+        <p class="erreur">To submit this form, please consent to being contacted</p>
+
+      </div>
+
+      <button type="submit">Submit</button>
+
+    </form>
+
+  </div>
+
+  <div class="popup" id="successPopup">
+    <div class="success-msg">
+      <img src="assets\images\icon-success-check.svg" alt="icon">
+      <p><strong>Message Sent!</strong></p>
+    </div>
+    <p>Thanks for completing the form.We'll be in touch soon!</p>
+  </div>
+
+
+
+
+
+  <div class="attribution">
+      Coded by <strong>Djihed Belabbes</strong> —
+      <a href="https://github.com/tchonsa" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/belabbes-djihad-180b11225?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+        target="_blank">LinkedIn</a>.
+    </div>
+
+
+  <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,224 @@
+@font-face {
+    font-family: 'Karla';
+    font-style: normal;
+    font-weight: 400;
+    src: url('assets/fonts/static/Karla-Regular.ttf') format('truetype');
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Karla';
+    font-style: normal;
+    font-weight: 700;
+    src: url('assets/fonts/static/Karla-Bold.ttf') format('truetype');
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Karla';
+    font-style: normal;
+    font-weight: 100 900;
+    /* variable font supports full range */
+    src: url('assets/fonts/Karla-VariableFont_wght.ttf') format('truetype');
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Karla';
+    font-style: italic;
+    font-weight: 100 900;
+    /* variable font supports full range */
+    src: url('assets/fonts/Karla-Italic-VariableFont_wght.ttf') format('truetype');
+    font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(148, 38%, 91%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Karla';
+}
+
+.container {
+    margin: 5rem;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    gap: 2rem;
+    padding: 2rem;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 650px;
+}
+
+.full-name {
+    display: flex;
+    gap: 1rem;
+}
+
+.fname,
+.lname,
+.option1,
+.option2 {
+    flex: 1;
+}
+
+
+
+input {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    margin: 0.5rem 0;
+    width: max-content;
+    cursor: pointer;
+    width: max-content;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+}
+
+
+
+input:hover {
+    border-color: #888;
+}
+
+.query-type {
+    display: flex;
+    flex-direction: column;
+}
+
+.options {
+    display: flex;
+    gap: 1rem;
+}
+
+.option-box {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    margin: 0.5rem 0;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.option-box input {
+    margin-right: 0.5rem;
+}
+
+.option-box input[type="radio"] {
+    transform: scale(1.5);
+}
+
+textarea {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    margin: 0.5rem 0;
+    cursor: pointer;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: hsl(169, 82%, 27%);
+    color: white;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+p {
+    color: red;
+    margin-bottom: 1rem;
+    display: none;
+}
+
+.error-border {
+    border: 1px solid red;
+}
+
+.popup {
+    display: none;
+    flex-direction: column;
+    border-radius: 8px;
+    background-color: hsl(187, 24%, 22%);
+    padding: 1.5rem;
+    position: fixed;
+}
+
+.success-msg {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+
+}
+
+.success-msg p {
+    font-size: large;
+}
+
+.popup p {
+    color: white;
+    display: block;
+    margin-bottom: 0;
+}
+
+.success-msg img {
+    width: 7%;
+}
+
+.attribution {
+    margin-bottom: 2rem;
+}
+
+@media (max-width : 400px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .full-name {
+        flex-direction: column;
+    }
+
+    .options {
+        flex-direction: column;
+    }
+
+    .email, .query-type, .message, .consent {
+        margin-top: 1rem;
+    }
+
+    .options {
+        gap: 0;
+    }
+
+    .option2 label, .option2 br {
+        display: none;
+    }
+}
